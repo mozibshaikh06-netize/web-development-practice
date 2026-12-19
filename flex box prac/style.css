@@ -131,3 +131,27 @@ body {
 
     margin-top: 20px;
 }
+
+@media(max-width:768px) {
+
+    .container {
+
+        flex-direction: column;
+    }
+
+    .sidebar {
+
+        order: 2;
+    }
+
+    .content {
+
+        order: 1;
+    }
+
+    .cards {
+
+        justify-content: center;
+    }
+
+}
