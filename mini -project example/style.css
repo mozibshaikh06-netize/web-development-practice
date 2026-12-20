@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: #2473e9;
+    color: #333;
+}
+
+/* navbar  */
+
+.navbar{
+    position:fixed ;
+    top: 0;
+    left: 0;
+    width: 100%;
+    
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjJF6gZoLO2CRxwpNcxnl-dN6Yy94TjbuufDjl6vMBZ6imCxEyZT-bJo4&s=10');
+    background-size:cover;
+    background-position: center; 
+   
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 20px 50px; 
+    z-index: 1000; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.nav-links{
+    display: flex;
+    list-style-type: none;
+    gap: 30px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.nav-link li a:hover{
+    color: orange;
+}
+
+.content {
+    margin-top: 120px;
+    padding: 40px;
+    text-align: center;
+    background-color: white;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0, 0, 0.5);
+    line-height: 1.6;
+
+}
+
+.content h1{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #222;
+}
